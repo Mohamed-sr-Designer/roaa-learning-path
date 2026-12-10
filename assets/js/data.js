@@ -1219,3 +1219,486 @@ const HEROES = [
     ]
   }
 ];
+
+/* ---------- ARABIC OPTION — Egyptian and Arab creators, per course ---------- */
+const AR_OPTIONS = {
+ "core-07": [
+  {
+   "id": "B7DaUm2MRQs",
+   "title": "Brief - يعني ايه بريف",
+   "by": "Amir Mohamed"
+  },
+  {
+   "id": "WaOq7lgi4gc",
+   "title": "فهم البريف ومراحل تنفيذ التصميم - كورس تصميم الإعلانات",
+   "by": "MoArt"
+  },
+  {
+   "id": "B1EHp_agZxM",
+   "title": "إزاي تطلع فكرة إعلان (الProcess من أول البريف لحد الفكرة)",
+   "by": "What The Fekr"
+  }
+ ],
+ "frg-01": [
+  {
+   "id": "C3tnmzWHPes",
+   "title": "Mood Board | يعني ايه موود بورد؟",
+   "by": "Mood Board - موود بورد"
+  },
+  {
+   "id": "ZRaGonZXCLw",
+   "title": "أساسيات كتابة الـ Prompt وصناعة الـ Mood Board (ChatGPT, Freepik, Canva)",
+   "by": "Khaled Azmy"
+  }
+ ],
+ "core-04": [
+  {
+   "id": "tGdSVmtwFk0",
+   "title": "اساسيات التايبوجرافي | الدرس الاول: انواع الخطوط",
+   "by": "AHMED MOSTAFA"
+  },
+  {
+   "id": "FFA1qI06BdQ",
+   "title": "كل أسرار التايبوجرافي في فيديو واحد: تصميم نصوص احترافية | خطة الـ PSD - حلقة 5",
+   "by": "Orange Square"
+  },
+  {
+   "id": "iMrXclwIIdI",
+   "title": "احترف التايبوجرافي في الجرافيك ديزاين | Typography in Design",
+   "by": "FatGraphics"
+  },
+  {
+   "id": "w5fClbhdD5I",
+   "title": "08 | شرح الـTypography للمصممين | دليلك الشامل | أنواع الخطوط واختيار فونت اللوجو عملياً",
+   "by": "كمال وحيد - Kamal Waheed"
+  }
+ ],
+ "d-03": [
+  {
+   "id": "9MELINHvIDU",
+   "title": "اتخصص في البورتفليو ولا اخليه فيه كل حاجة؟ ازاي اختار الخطوط المناسبة للتصميم ؟ | الرد على الأسئلة 3",
+   "by": "Nour Design"
+  },
+  {
+   "id": "GT7TCsFz6cc",
+   "title": "أساسيات التايبوجرافي العربي والشعارات النصية | ورشة حبراير | ستوديو رفيق",
+   "by": "Rafeeq"
+  }
+ ],
+ "core-06": [
+  {
+   "id": "wHCauzqO3kk",
+   "title": "!!أية سر اختيار الالوان المناسبة للتصميم ؟؟و ما هى نظرية الالوان",
+   "by": "Nour Design"
+  },
+  {
+   "id": "Vk7apgX3PAs",
+   "title": "ازاي تحترف نظرية الألوان | Color Theory in Graphic Design",
+   "by": "FatGraphics"
+  },
+  {
+   "id": "mWYq_GJHxkI",
+   "title": "أساسيات الألوان في التصميم (نظرية الألوان وعناصر)",
+   "by": "Ahmad Sekmani"
+  }
+ ],
+ "des-03": [
+  {
+   "id": "_fBfFz6b8dU",
+   "title": "السر اللي بيخلي أي تصميم متناسق! (شرح الجريد ببساطة)",
+   "by": "Aya Ebrahim"
+  },
+  {
+   "id": "V_cGBPtBGhI",
+   "title": "اعرف أنواع الجريدز في الجرافيك ديزاين | Layout Grids Explained",
+   "by": "FatGraphics"
+  },
+  {
+   "id": "RcQtd1eUGuk",
+   "title": "ازاي توصل لمستوي جديد في التصميم مع أسرار الـ Layout الاحترافية الجزء الأول",
+   "by": "FatGraphics"
+  },
+  {
+   "id": "B4BmtW_lx2g",
+   "title": "قواعد التكوين الإحترافي مع بعض المفاهيم الأساسية | كورس كامل !",
+   "by": "Orange Square"
+  }
+ ],
+ "des-01": [
+  {
+   "id": "WlTsKiVwZAM",
+   "title": "كورس فوتوشوب كامل من الصفر للمبتدئين، 4 ساعات شرح تفصيلي",
+   "by": "Nour Design"
+  },
+  {
+   "id": "yD66BBLtcM8",
+   "title": "تعليم الفوتوشوب فى ساعتين ونصف | كورس فوتوشوب كامل",
+   "by": "Amr Atallah - عمرو عطاالله"
+  },
+  {
+   "id": "Xxpn37-DB_E",
+   "title": "02 |ازاي اتعامل مع الفوتوشوب لأول مره ؟ | كورس فوتوشوب كامل",
+   "by": "AHMED MOSTAFA"
+  },
+  {
+   "id": "nnRQiSQ7Z_M",
+   "title": "04 | مفهوم القناع في الفوتوشوب | كورس فوتوشوب كامل",
+   "by": "AHMED MOSTAFA"
+  }
+ ],
+ "d-02": [
+  {
+   "id": "5OFRMSo_Y58",
+   "title": "أهم الأسرار لتعليم الريتاتش ومعالجة البشرة بشكل احترافي مثل الصورين وبوسترات الأفلام",
+   "by": "Ahmed Hamdy - احمد حمدي"
+  },
+  {
+   "id": "w__r_F1FwNY",
+   "title": "تسريب أسرار و تكنيك ريتاتش المحترفين بالفوتوشوب معلومات لأول مره علي اليوتيوب /photoshop",
+   "by": "Hesham Etsh"
+  },
+  {
+   "id": "NwmtzpT8Ea8",
+   "title": "كورس ريتاتش ميكب بالفوتوشوب واداة بيوتي ريتاتش من الصفر وحتي الاحتراف",
+   "by": "Osama Mohamed HD"
+  }
+ ],
+ "frg-03": [
+  {
+   "id": "Yd01lGn8AbM",
+   "title": "من مبتدء إلى محترف في دمج الصور وتصحيح الالوان بالفوتوشوب ! Color matching in photoshop",
+   "by": "Nour Design"
+  },
+  {
+   "id": "eyPLsXhg6XI",
+   "title": "شرح تفصيلي لتصميم دمج بالفوتوشوب بدون ملل Tutorial Photo manipulation",
+   "by": "Ahmed Hamdy - احمد حمدي"
+  }
+ ],
+ "core-05": [
+  {
+   "id": "-a1f9XHQX28",
+   "title": "شرح تفصيلي لتصميم دمج بالفوتوشوب Full Tutorial Photo manipulation - The mysterious elephant",
+   "by": "Nour Design"
+  },
+  {
+   "id": "kSYtWFeE-lc",
+   "title": "10 نصايح لتصميماتك كنت اتمنى حد يقولهملي! Photo Manipulation tips",
+   "by": "Nour Design"
+  }
+ ],
+ "frg-05": [
+  {
+   "id": "ggHH0HUBKS0",
+   "title": "تصميم سوشيال ميديا بالتفصيل 6 - Photoshop Tutorials | social media post 6",
+   "by": "Ahmed Shakshak - أحمد شكشك"
+  },
+  {
+   "id": "LD5kTKLzEeo",
+   "title": "تعالى نصمم إعلان عصير احترافي بالفوتوشوب - خطوة بخطوة",
+   "by": "Nour Design"
+  },
+  {
+   "id": "gbuQ2e2Tf7s",
+   "title": "شرح 6 تصاميم سوشيال ميديا بالفوتوشوب | تصميم اعلانات للجيم",
+   "by": "Amr Gaber - عمرو جابر"
+  }
+ ],
+ "s2-07": [
+  {
+   "id": "trMVZ3KTeak",
+   "title": "تصميم بوستات سوشيال ميديا احترافية باستخدام Grid في فوتوشوب | دليل شامل 2025",
+   "by": "Wael Graphics"
+  },
+  {
+   "id": "UI_iBi4t_a0",
+   "title": "ازاي تصمم كامبين من الصفر ! مع شوية أسرار هتنقل مستواك نهائياً",
+   "by": "Ahmed Hamdy - احمد حمدي"
+  },
+  {
+   "id": "0lq2GEt3FLU",
+   "title": "دليلك الكامل لتصميمات السوشيال ميديا بكل التفاصيل",
+   "by": "Medhat Labib"
+  }
+ ],
+ "bon-uiux": [
+  {
+   "id": "MJDPFYe_0g0",
+   "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الأولى المقدمة",
+   "by": "Ehab Fayez"
+  },
+  {
+   "id": "YQ8kgnIVLMw",
+   "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الثالثه ايه الجهاز الي محتاجه؟",
+   "by": "Ehab Fayez"
+  },
+  {
+   "id": "1SfKlnZxdNw",
+   "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الرابعه كل حاجه محتاج تعرفها عن الالوان Color",
+   "by": "Ehab Fayez"
+  },
+  {
+   "id": "IgcyqReaUb8",
+   "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة الخامسة كل حاجه محتاج تعرفها عن النصوص Typography",
+   "by": "Ehab Fayez"
+  },
+  {
+   "id": "kr7ExgMWmAY",
+   "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السادسة كل حاجه عن المسافات UI Spacing",
+   "by": "Ehab Fayez"
+  },
+  {
+   "id": "gJ5SHjWMTyE",
+   "title": "كورس تعلم الـ UI Design من الصفر للاحتراف | الحلقة السابعة كل حاجه عن الـ UI Layout الجزء الاول",
+   "by": "Ehab Fayez"
+  },
+  {
+   "id": "-zkYtn7cIew",
+   "title": "تعلم فيجما في 75 دقيقة || كراش كورس فيجما مجاني || FREE Figma Crash Course",
+   "by": "Pixilence"
+  }
+ ],
+ "u-01": [
+  {
+   "id": "M6FfVwW6Bw0",
+   "title": "إزاي بيفكر مصمم الـ UX؟ الـ 5 مراحل لأي منتج ناجح | UI/UX #2",
+   "by": "Zyad Toson"
+  },
+  {
+   "id": "5vV4LqqWcRw",
+   "title": "درس 3 - UX UI Research - مرحله الدراسه والبحث",
+   "by": "Marwa Kamal"
+  },
+  {
+   "id": "La2cb9wZfGU",
+   "title": "Wireframesازاي تعمل | UX UI Course [بالعربي]",
+   "by": "Asma"
+  },
+  {
+   "id": "ugUEAuQdDJk",
+   "title": "إزاي تبدأ مشروع UI/UX من الصفر — حلقة 20 | كورس UI/UX",
+   "by": "Zyad Toson"
+  }
+ ],
+ "u-02": [
+  {
+   "id": "1hJjyL0o7vg",
+   "title": "شرح الـ Prototype في فيجما - Figma Prototyping Tutorial",
+   "by": "Islam Hefney"
+  },
+  {
+   "id": "DikD1foHcWU",
+   "title": "كورس فيجما بالعربي 24 | شرح كامل للبروتوتايب بداخل برنامج فيجما \"Prototype\"",
+   "by": "عادل جبر"
+  },
+  {
+   "id": "BmnKevgLyc8",
+   "title": "شرح البروتايب في فيجما خطوة بخطوة — حلقة 17 | كورس UI/UX",
+   "by": "Zyad Toson"
+  }
+ ],
+ "u-03": [
+  {
+   "id": "_SK2L3Nns_s",
+   "title": "شرح Design System - Part 1 Foundations",
+   "by": "Islam Hefney"
+  },
+  {
+   "id": "UoLIxC750ls",
+   "title": "How to create a design system - ازاي تعمل ديزاين سيستم وايه مميزاته",
+   "by": "Ehab Fayez"
+  },
+  {
+   "id": "3L_PRtlDyAg",
+   "title": "كل حاجة عن اوتو لاي اوت في فيجما - Everything About Auto Layout in Figma",
+   "by": "Islam Hefney"
+  },
+  {
+   "id": "FeSWuQ2sW9E",
+   "title": "تطبيق عملي على Auto Layout في Figma — حلقة 13 | كورس UI/UX بالعربي",
+   "by": "Zyad Toson"
+  }
+ ],
+ "des-07": [
+  {
+   "id": "hFEtBCczEAI",
+   "title": "كل اللي محتاج تعرفه عن الـ Art Direction في فيديو واحد!",
+   "by": "Orange Square"
+  },
+  {
+   "id": "x_XeMmG90pE",
+   "title": "شغلك كله شبه بعض ؟ كورس كامل عن الارت دايركشن",
+   "by": "Medhat Labib"
+  },
+  {
+   "id": "pbL1R6RE9-o",
+   "title": "ايه هو الـ Art Direction وازاي الـArt Director بيفكر في الحملة الإعلانية ؟",
+   "by": "Nasr Design - نصر ديزاين"
+  },
+  {
+   "id": "p3xV6X4ml-s",
+   "title": "ازاي تبقي ارت ديركتور في شركة اعلانات؟ | Art Director",
+   "by": "AHMED MOSTAFA"
+  }
+ ],
+ "des-08": [
+  {
+   "id": "cPVcjkcq5Ic",
+   "title": "إزاي تطلع فكرة إعلان؟ | 20 طريقة للتفكير الإبداعي من الصفر",
+   "by": "farouk elkady"
+  },
+  {
+   "id": "GYrJvYef9ec",
+   "title": "اتعلم إخراج وكتابة الإعلانات من علي علي - Learn advertising from Ali Ali",
+   "by": "What The Fekr"
+  },
+  {
+   "id": "-kUC1Z_dXoU",
+   "title": "ايه هيا وظيفه الـ creative director ؟",
+   "by": "Ahmad Tawfeeq"
+  }
+ ],
+ "ang-01": [
+  {
+   "id": "tg54J5eY8wE",
+   "title": "أزاي تطلع بافكار جديدة",
+   "by": "CART CODE  -- د. حسن المراغي"
+  },
+  {
+   "id": "givVVM522_A",
+   "title": "الفرق بين ال Art Direction VS Concept",
+   "by": "farouk elkady"
+  }
+ ],
+ "core-08": [
+  {
+   "id": "6IrbUM9xbRU",
+   "title": "تعلم كيف تقدم تصميمك للعميل باحترافية | كواليس عرض الهوية على العميل وتبرير القرارات التصميمية",
+   "by": "Rafeeq"
+  },
+  {
+   "id": "iSRlpMxAurw",
+   "title": "كيف تقدم الهوية البصرية للعميل بأسلوب احترافي - Brand Identity Presentation مع ماجد سرية",
+   "by": "Shoair Community"
+  },
+  {
+   "id": "cDzYVBqwGlY",
+   "title": "أسهل طريقة تعرض بيها شغلك | وإزاي تبعته للعميل صح؟ (عمل بورتفوليو احترافي)",
+   "by": "Designawy"
+  }
+ ],
+ "core-09": [
+  {
+   "id": "SvQKNqXgRc4",
+   "title": "إزاي تتعامل مع الـ Feedback | الوصفة السحرية (حلقة ١١)",
+   "by": "بريف مفتوح"
+  },
+  {
+   "id": "ul80ya_OAgs",
+   "title": "عقدة \"كبر اللوجو شوية\": إزاي تقنع العميل من غير ما تبوظ التصميم",
+   "by": "FatGraphics"
+  }
+ ],
+ "des-09": [
+  {
+   "id": "wgZZ3wqiSq0",
+   "title": "أبدأ منين وأتعلم أية؟ دليلك الشامل لتعلم التصميم بالذكاء الصناعي.",
+   "by": "Nour Design"
+  },
+  {
+   "id": "y69pS3Rief4",
+   "title": "ازاي تستخدم الذكاء الاصطناعي في التصميمات بسهولة خطوة بخطوة",
+   "by": "Ahmed Mounir"
+  },
+  {
+   "id": "Jf6p209d6aM",
+   "title": "كورس التصميم بالذكاء الاصطناعي AI مجهود اقل جوده اعلي سرعة التنفيذ |AI design course",
+   "by": "MR_GRD"
+  }
+ ],
+ "des-10": [
+  {
+   "id": "M3VFpDFgoSM",
+   "title": "ابتكار شخصيات متسقة في Midjourney (شرح مبسط!)",
+   "by": "Future Factors AI"
+  },
+  {
+   "id": "SSUtWOlCI-w",
+   "title": "تعلم Midjourney من الصفر دليل سهل للمبتدئين",
+   "by": "Learning Heroes"
+  }
+ ],
+ "lad-06": [
+  {
+   "id": "a-IdD-RGb4Q",
+   "title": "أساسيات الإضاءة في البلندر | Lighting in Blender 3D",
+   "by": "Ali Khadoor"
+  },
+  {
+   "id": "MUVeQn139mY",
+   "title": "كل ما تحتاج لمعرفته عن الشيدر في بلندر",
+   "by": "Ali Khadoor"
+  },
+  {
+   "id": "pH5ZBU8S1Os",
+   "title": "ازاي تستخدم HDRI في بلندر للمبتدئين | إضاءة واقعية في 4 دقايق",
+   "by": "Shawky 3D"
+  }
+ ],
+ "lad-09": [
+  {
+   "id": "7jl9afO0E4Q",
+   "title": "MASTER 3D PRODUCT ANIMATION : Step-by-Step Tutorial بالعربى",
+   "by": "Seif Hussam3D"
+  },
+  {
+   "id": "Jr-fW2p_yJE",
+   "title": "3D PERFUME SCENE : Step-by-Step Tutorial بالعربى",
+   "by": "Seif Hussam3D"
+  },
+  {
+   "id": "S8V5LZf9mUc",
+   "title": "3d Product in Blender اتعلم تصميم اعلانات المنتجات علي بلندر بالعربي",
+   "by": "GraphicMind  Studio"
+  }
+ ],
+ "des-12": [
+  {
+   "id": "4p87PLwFExI",
+   "title": "ازاي تعمل هوية بصرية وتستخدمها | Brand Identity خطوة بخطوة - الجزء الأول",
+   "by": "FatGraphics"
+  },
+  {
+   "id": "_jPqkDucANA",
+   "title": "10 | تصميم هوية بصرية كاملة من الصفر وتطبيقها على موكابس | تريكاتAi وتحويل اللوجو 3D",
+   "by": "كمال وحيد - Kamal Waheed"
+  },
+  {
+   "id": "lbbxs7vbMQY",
+   "title": "كورس تصميم الهويات البصرية",
+   "by": "Hwthr™"
+  }
+ ],
+ "s2-01": [
+  {
+   "id": "BXgne-9oKh4",
+   "title": "ازاي تعمل بورتفليو قوي ؟!",
+   "by": "Nour Design"
+  },
+  {
+   "id": "BUyPgQlNQuE",
+   "title": "شرح موقع بيهانس بالتفصيل | دليلك الشامل عليه وإزاي تعرض شغلك بطريقة إحترافية وجذابة | Behance",
+   "by": "Orange Square"
+  },
+  {
+   "id": "j2t4UKDOL2s",
+   "title": "دليلك الكامل لتعلم موقع Behance | ازاي تعمل Portfolio احترافي كمصمم",
+   "by": "Omar Atef"
+  },
+  {
+   "id": "hF1Kc4bTkP8",
+   "title": "اعرض مشروعك الـ UI/UX على Behance كالمحترفين! (شرح كامل) | كورس فيجما الدرس 32",
+   "by": "Safaa Saeed"
+  }
+ ]
+};

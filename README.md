@@ -7,6 +7,9 @@ Graphico Studio brand (the SOIC pitch look):
   creative direction. 17 stages, 29 free courses, about 157 hours (around 9 hours a week).
 - **Library**: the two-question course finder plus all the free videos, with filters.
 
+Every course also has an **Arabic option** (`AR_OPTIONS` in `data.js`): 85 videos from Egyptian and Arab
+creators, switched on with the English / بالعربي toggle. The library includes them too.
+
 The 3D part starts with **Badr Diab's "Blender Unlocked"** (Arabic, 10 episodes) and then his
 physics episodes from "VFX & CGI Like a Pro" (episodes 18 to 22). Both are also in the library.
 

@@ -41,7 +41,8 @@
       <h1 class="h-hero">Roaa<br><span class="hl">Mohamed</span></h1>
       <p class="ar-line" lang="ar" dir="rtl">رؤى محمد — من جونيور لميد ليفل في ٤ شهور</p>
       <p class="lede mt-s">Four months of free video courses to take Roaa from junior to a mid-level designer, in four skills:
-        <b>3D</b>, <b>UI/UX</b>, <b>Photoshop design</b> and <b>creative direction</b>. Each stage opens once the one before it is done.</p>
+        <b>3D</b>, <b>UI/UX</b>, <b>Photoshop design</b> and <b>creative direction</b>. Each stage opens once the one before it is done.
+        Every course also has an <b>Arabic option</b>, the same topic explained by Egyptian and Arab designers.</p>
       <div class="levelbar">
         <span class="levelbar__now">Junior</span>
         <span class="levelbar__line"><i></i></span>
@@ -70,7 +71,14 @@
         <p class="ar-sub" lang="ar" dir="rtl">كل مرحلة بتفتح لما اللي قبلها تخلص</p>
         <p class="lede small mt-s">Click a stage to see its courses. Tick a course once its hand-in piece is done.</p>
       </div>
-      <button class="btn btn--ghost btn--small" id="reset">Reset progress</button>
+      <div class="path-tools">
+        <div class="langsw langsw--big" role="group" aria-label="Video language for the whole path">
+          <span class="langsw__l">Videos in</span>
+          <button type="button" data-setlang="en" aria-pressed="true">English</button>
+          <button type="button" data-setlang="ar" aria-pressed="false" lang="ar">بالعربي</button>
+        </div>
+        <button class="btn btn--ghost btn--small" id="reset">Reset progress</button>
+      </div>
     </div>
     <div id="path" class="path"></div>
   </div>

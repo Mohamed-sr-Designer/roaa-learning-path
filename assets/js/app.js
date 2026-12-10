@@ -21,8 +21,26 @@ const COURSE_INDEX = (() => {
   [CORE_MISSIONS, Object.values(TRACK_MISSIONS).flat(), LADDER_MISSIONS, DESIGN_MISSIONS,
    STAGE2_MISSIONS, STAGE3_MISSIONS, TL_MISSIONS, THINKING_MISSIONS, BONUS_MISSIONS, RD_MISSIONS]
     .forEach(list => list.forEach(x => m[x.id] = x));
+  /* the Arabic option: Egyptian and Arab creators, per course */
+  Object.entries(AR_OPTIONS).forEach(([id, vs]) => { if (m[id]) m[id].ar = vs; });
   return m;
 })();
+
+/* video language: 'en' (original) or 'ar' (Arabic option), one choice for the whole path */
+const LANG_KEY = 'graphico-roaa-lang-v1';
+let lang = (() => { try { return localStorage.getItem(LANG_KEY) === 'ar' ? 'ar' : 'en'; } catch (e) { return 'en'; } })();
+function setLang(l) {
+  lang = l === 'ar' ? 'ar' : 'en';
+  try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+  const p = $('#path'); if (p) p.dataset.lang = lang;
+  $$('[data-setlang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setlang === lang)));
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-setlang]');
+  if (!b) return;
+  setLang(b.dataset.setlang);
+  if (b.closest('.course')) toast(lang === 'ar' ? 'الفيديوهات بالعربي' : 'Videos in English', 'for every course');
+});
 
 const ME = HEROES[0];
 const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-');
@@ -52,10 +70,32 @@ function videoCard(v) {
       ${v.by ? `<span class="vid__by">${esc(v.by)}</span>` : ''}
     </a>`;
 }
+const isArabic = v => /[؀-ۿ]/.test(v.title + v.by);
 function videosHTML(c) {
   const vs = videosFor(c);
-  if (!vs.length) return '';
-  return `<div class="vids"><div class="sub-label">Watch · ${vs.length} video${vs.length === 1 ? '' : 's'}</div><div class="vids__grid">${vs.map(videoCard).join('')}</div></div>`;
+  const ar = c.ar || [];
+  if (!vs.length && !ar.length) return '';
+  const grid = list => `<div class="vids__grid">${list.map(videoCard).join('')}</div>`;
+  /* a course that is already in Arabic (Badr Diab) has one list, no switch */
+  if (!ar.length) {
+    const already = vs.every(isArabic) || /Badr Diab/.test(c.source);
+    return `<div class="vids"><div class="sub-label">Watch · ${vs.length} video${vs.length === 1 ? '' : 's'}${already ? ' · <span class="ar-tag" lang="ar">بالعربي</span>' : ''}</div>${grid(vs)}</div>`;
+  }
+  return `
+    <div class="vids">
+      <div class="vids__top">
+        <div class="sub-label">Watch</div>
+        <div class="langsw" role="group" aria-label="Video language">
+          <button type="button" data-setlang="en" aria-pressed="${lang === 'en'}">English · ${vs.length}</button>
+          <button type="button" data-setlang="ar" aria-pressed="${lang === 'ar'}" lang="ar">بالعربي · ${ar.length}</button>
+        </div>
+      </div>
+      <div class="vids__panel vids__panel--en">${grid(vs)}</div>
+      <div class="vids__panel vids__panel--ar">
+        <p class="ar-note" lang="ar" dir="rtl">أوبشن تاني بالعربي: نفس الموضوع من مصممين مصريين وعرب.</p>
+        ${grid(ar)}
+      </div>
+    </div>`;
 }
 
 /* ============================================================
@@ -335,6 +375,7 @@ function renderPath() {
 
   $('#path-count').textContent = rows.length;
   $('#path').innerHTML = pathHTML();
+  setLang(lang);
   wirePath();
   wireNextUp();
 }

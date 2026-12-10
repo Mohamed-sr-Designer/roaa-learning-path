@@ -88,7 +88,7 @@ function libCourses() {
   Object.entries(LIB_TOPIC_OF).forEach(([topic, ids]) => ids.forEach(id => {
     const c = COURSE_INDEX[id]; if (!c) return;
     const vs = (c.videos && c.videos.length) ? c.videos : (youtubeId(c.url) ? [{ id: youtubeId(c.url), title: c.title, by: '' }] : []);
-    out.push({ c, topic, level: libLevelOf(c), videos: vs });
+    out.push({ c, topic, level: libLevelOf(c), videos: [...vs, ...(c.ar || [])] });
   }));
   return out;
 }
