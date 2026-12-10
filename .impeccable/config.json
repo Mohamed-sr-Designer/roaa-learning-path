@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-10T09:15:54.956Z",
+        "reason": "Claude: Graphico brand from the SOIC pitch the user asked to match uses lime uppercase eyebrows and uppercase footer labels"
+      },
+      {
+        "rule": "all-caps-body",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-10T09:15:55.191Z",
+        "reason": "Claude: Graphico brand from the SOIC pitch the user asked to match uses lime uppercase eyebrows and uppercase footer labels"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "assets/css/style.css"
+        ],
+        "createdAt": "2026-12-10T09:15:55.421Z",
+        "reason": "Claude: only remaining glow is the pink REC dot on the Graphico wordmark, copied from the pitch's .wmk .rec b"
+      }
+    ]
+  }
+}

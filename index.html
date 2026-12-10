@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graphico Studio — Roaa Mohamed's Learning Path</title>
+<meta name="description" content="Roaa Mohamed's four month learning path, junior to mid-level: 3D, UI/UX, Photoshop design and creative direction. Graphico Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Alexandria:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230A0A14'/><text x='16' y='24' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='22' fill='%23F4F2FF'>G</text><circle cx='24' cy='8' r='4' fill='%23FF3D8B'/></svg>">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <span class="wmk wmk--loader">Graph<span class="rdot">i<b></b></span>co</span>
+  <span class="loader__bar"><i></i></span>
+</div>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="#path" aria-label="Graphico Studio, learning path">
+      <span class="wmk">Graph<span class="rdot">i<b></b></span>co</span>
+      <span class="brand__sep"></span>
+      <span class="brand__tag">Learning<br>Path</span>
+    </a>
+    <nav class="nav">
+      <button data-go="path">Roaa’s path</button>
+      <button data-go="library">Library</button>
+    </nav>
+    <div class="hud" id="hud"></div>
+  </div>
+</header>
+
+<!-- ============ ROAA'S PATH ============ -->
+<section class="view is-active" id="view-path">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">A learning path by Graphico Studio · <span class="rec-l">● REC</span></p>
+      <h1 class="h-hero">Roaa<br><span class="hl">Mohamed</span></h1>
+      <p class="ar-line" lang="ar" dir="rtl">رؤى محمد — من جونيور لميد ليفل في ٤ شهور</p>
+      <p class="lede mt-s">Four months of free video courses to take Roaa from junior to a mid-level designer, in four skills:
+        <b>3D</b>, <b>UI/UX</b>, <b>Photoshop design</b> and <b>creative direction</b>. Each stage opens once the one before it is done.</p>
+      <div class="levelbar">
+        <span class="levelbar__now">Junior</span>
+        <span class="levelbar__line"><i></i></span>
+        <span class="levelbar__to">Mid-level</span>
+      </div>
+      <div class="stats" id="me-stats"></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="sec-head mt-l">
+      <div>
+        <p class="eyebrow">01 · The goal</p>
+        <h2 class="h-l">What mid-level looks like</h2>
+        <p class="ar-sub" lang="ar" dir="rtl">الهدف: أربع مهارات، كل واحدة ليها شكل واضح للميد ليفل</p>
+      </div>
+    </div>
+    <div class="skills" id="me-skills"></div>
+
+    <div class="card pad mt-l prog-card" id="me-prog"></div>
+
+    <div class="sec-head mt-l">
+      <div>
+        <p class="eyebrow">02 · The path</p>
+        <h2 class="h-l">Learning path — <span id="path-count">0</span> stages</h2>
+        <p class="ar-sub" lang="ar" dir="rtl">كل مرحلة بتفتح لما اللي قبلها تخلص</p>
+        <p class="lede small mt-s">Click a stage to see its courses. Tick a course once its hand-in piece is done.</p>
+      </div>
+      <button class="btn btn--ghost btn--small" id="reset">Reset progress</button>
+    </div>
+    <div id="path" class="path"></div>
+  </div>
+</section>
+
+<!-- ============ LIBRARY ============ -->
+<section class="view" id="view-library">
+  <div class="hero hero--s">
+    <div class="wrap">
+      <p class="eyebrow">Library</p>
+      <h1 class="h-hero h-hero--s">Find what to<br><span class="hl">learn next.</span></h1>
+      <p class="ar-line" lang="ar" dir="rtl">المكتبة — كورسات مجانية مختارة ليكي</p>
+      <p class="lede mt-s">
+        Answer two short questions and get a plan of free video courses. You choose what goes on your list.
+        The library holds <b id="lib-count">0</b> free videos on video, editing, motion, direction, UI/UX, 3D, design, branding and AI.
+      </p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="card pad mt-m" id="lib-quiz"></div>
+    <div id="lib-results" class="mt-l"></div>
+    <div class="card pad mt-l"><h2 class="h-s">My list</h2><div class="mt-s" id="lib-mine"></div></div>
+    <div class="mt-xl">
+      <div class="sec-head"><div><p class="eyebrow">Everything</p><h2 class="h-l">The whole library</h2><p class="lede small mt-s">Filter by topic, level or software, or search for a word.</p></div></div>
+      <div class="search"><span class="search__icon" aria-hidden="true">⌕</span><input id="lib-search" type="search" placeholder="Search videos, for example “Blender”, “Figma”, “retouching”" aria-label="Search videos" autocomplete="off"></div>
+      <div id="lib-filters" class="mt-s"></div>
+      <div id="lib-all" class="mt-s"></div>
+    </div>
+  </div>
+</section>
+
+<div class="toasts" id="toasts"></div>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <span class="wmk wmk--foot">Graph<span class="rdot">i<b></b></span>co</span>
+      <p class="foot__st">Studio</p>
+    </div>
+    <p>Roaa Mohamed · Learning path<br>Made by <a class="foot__by" href="https://mohamedtarekk.com" target="_blank" rel="noopener">Mohamed Tarek · mohamedtarekk.com</a><br>&copy; <span id="year"></span> Graphico Studio</p>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/library.js"></script>
+</body>
+</html>
