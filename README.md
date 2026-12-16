@@ -1,7 +1,7 @@
 # Grafinci — Roaa Mohamed's Learning Path
 
 A copy of the Osolutions learning-path site, cut down to two pages and re-skinned in the
-Grafinci brand (the SOIC pitch look):
+Grafinci brand:
 
 - **Roaa's path**: junior to mid-level in four months across 3D, UI/UX, Photoshop design and
   creative direction. 17 stages, 29 free courses, about 157 hours (around 9 hours a week).
@@ -27,5 +27,5 @@ All content is in `assets/js/data.js`:
 - Start date: `PROGRAM.startDate`
 
 Progress is saved in the browser (`localStorage`, key `graphico-roaa-progress-v1`).
-Brand: night `#0A0A14`, lime `#D8FF3E`, pink `#FF3D8B`, purple `#7B2FF7`; Archivo condensed
+Brand: ink `#0C0B10`, turquoise `#00F0C8`, blue `#2E3BFF`; Archivo condensed
 for headings, Alexandria for the Arabic lines.
