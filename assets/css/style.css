@@ -1,5 +1,5 @@
 /* ============================================================
-   Graphico Studio — Learning Path
+   Grafinci — Learning Path
    Brand: night #0A0A14 · lime #D8FF3E · pink #FF3D8B · purple #7B2FF7
    Type: Archivo (condensed display), Alexandria (Arabic)
    ============================================================ */
@@ -55,21 +55,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 :focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; border-radius: 4px; }
 [lang="ar"] { font-family: var(--f-ar); }
 
-/* ---------- WORDMARK ---------- */
-.wmk {
-  font-family: var(--f-display); font-weight: 800; font-stretch: 75%;
-  letter-spacing: -.03em; line-height: .9; white-space: nowrap; color: var(--white);
-  font-size: 30px; display: inline-block;
-}
-.wmk .rdot { position: relative; display: inline-block; }
-.wmk .rdot b {
-  position: absolute; left: 50%; top: -.02em; width: .22em; height: .22em; border-radius: 50%;
-  background: var(--pink); transform: translateX(-50%);
-  box-shadow: 0 0 0 .04em var(--bg), 0 0 .3em var(--pink);
-  animation: rec 1.6s ease-in-out infinite;
-}
-@keyframes rec { 50% { opacity: .35; } }
-.rec-l { color: var(--pink); }
+/* ---------- LOGO ---------- */
+.logo { display: block; height: 30px; width: auto; }
 
 /* ---------- TYPE ---------- */
 h1, h2, h3 { margin: 0; font-family: var(--f-display); font-weight: 800; font-stretch: 75%; letter-spacing: -.015em; line-height: 1; }
@@ -110,7 +97,7 @@ h1, h2, h3 { margin: 0; font-family: var(--f-display); font-weight: 800; font-st
   transition: opacity .4s ease;
 }
 .loader.is-gone { opacity: 0; pointer-events: none; }
-.wmk--loader { font-size: 64px; }
+.logo--loader { height: 64px; }
 .loader__bar { width: 160px; height: 3px; background: var(--line); border-radius: 3px; overflow: hidden; }
 .loader__bar i { display: block; height: 100%; width: 40%; background: var(--grad); animation: load 1s ease-in-out infinite; }
 @keyframes load { from { transform: translateX(-100%); } to { transform: translateX(260%); } }
@@ -360,7 +347,7 @@ h1, h2, h3 { margin: 0; font-family: var(--f-display); font-weight: 800; font-st
 /* ---------- FOOTER ---------- */
 .foot { border-top: 1px solid var(--line); padding: 40px 0 48px; }
 .foot__in { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
-.wmk--foot { font-size: 48px; }
+.logo--foot { height: 48px; }
 .foot__st { margin: 6px 0 0; font-size: 13px; font-weight: 700; letter-spacing: .5em; text-transform: uppercase; color: var(--soft); }
 .foot p { color: var(--muted); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; margin: 0; text-align: right; line-height: 1.8; }
 .foot .foot__st { text-align: left; }

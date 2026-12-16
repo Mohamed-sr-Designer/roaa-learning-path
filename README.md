@@ -1,7 +1,7 @@
-# Graphico Studio — Roaa Mohamed's Learning Path
+# Grafinci — Roaa Mohamed's Learning Path
 
 A copy of the Osolutions learning-path site, cut down to two pages and re-skinned in the
-Graphico Studio brand (the SOIC pitch look):
+Grafinci brand (the SOIC pitch look):
 
 - **Roaa's path**: junior to mid-level in four months across 3D, UI/UX, Photoshop design and
   creative direction. 17 stages, 29 free courses, about 157 hours (around 9 hours a week).

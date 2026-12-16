@@ -1,11 +1,11 @@
 /* ============================================================
-   GRAPHICO STUDIO — Learning Path for Roaa Mohamed
+   GRAFINCI — Learning Path for Roaa Mohamed
    Junior to Mid-level · 3D, UI/UX, Photoshop design, creative direction
    Edit this file to change the path. Nothing is hard-coded in the HTML.
    ============================================================ */
 
 const PROGRAM = {
-  title: 'Graphico Studio — Learning Path',
+  title: 'Grafinci — Learning Path',
   startDate: '2026-12-13',
   days: 120,
   ranks: ['Junior', 'Mid-level', 'Senior'],

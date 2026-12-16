@@ -1,5 +1,5 @@
 /* ============================================================
-   Graphico Studio — Learning Path (Roaa Mohamed)
+   Grafinci — Learning Path (Roaa Mohamed)
    ============================================================ */
 
 const STORE_KEY = 'graphico-roaa-progress-v1';
